@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="American Dental Clinic — State-of-the-art dental care in Islamabad, Pakistan. Providing proper treatment for each individual since 2001." />
+  <title>American Dental Clinic | Home — Premium Dental Care in Islamabad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================= -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">American Dental Clinic</a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="about.html"    class="nav__link">About Us</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="gallery.html"  class="nav__link">Gallery</a></li>
+        <li><a href="packages.html" class="nav__link">Packages</a></li>
+        <li><a href="contact.html"  class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile" aria-hidden="true">
+    <ul class="nav__mobile-links" role="list">
+      <li><a href="index.html"    class="nav__mobile-link">Home</a></li>
+      <li><a href="about.html"    class="nav__mobile-link">About Us</a></li>
+      <li><a href="services.html" class="nav__mobile-link">Services</a></li>
+      <li><a href="gallery.html"  class="nav__mobile-link">Gallery</a></li>
+      <li><a href="packages.html" class="nav__mobile-link">Packages</a></li>
+      <li><a href="contact.html"  class="nav__mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- =========================================================
+         HERO
+    ========================================================= -->
+    <section class="hero" style="background: url('https://picsum.photos/1200/600?random=1') center/cover no-repeat;">
+      <div class="hero__content reveal">
+        <span class="hero__label">Islamabad's Premier Dental Practice — Since 2001</span>
+        <h1 class="hero__title">
+          Achieve Your<br />
+          <em>Desired Perfect Smile!</em>
+        </h1>
+        <p class="hero__sub">
+          Providing proper treatment for each individual. Full range of cosmetic dentistry treatment with the latest trends in esthetic dental care — pain free, friendly, and compassionate.
+        </p>
+        <div class="hero__cta">
+          <a href="contact.html" class="btn btn--primary">Book an Appointment</a>
+          <a href="services.html" class="btn btn--outline">Our Services</a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__shape">
+          <div class="hero__shape-main">
+            <!-- Tooth SVG decoration -->
+            <svg class="hero__tooth" viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M60 8C38 8 18 22 18 44c0 10 4 20 8 28l6 40c1 6 4 12 10 14 4 1 8-2 10-6 2-4 4-8 8-8s6 4 8 8c2 4 6 7 10 6 6-2 9-8 10-14l6-40c4-8 8-18 8-28 0-22-20-36-42-36z" fill="rgba(255,255,255,0.18)" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+              <path d="M44 30c-4 2-8 8-8 14" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="hero__shape-accent"></div>
+          <div class="hero__shape-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TRUST BAR
+    ========================================================= -->
+    <section class="trust-bar" style="background: #2D6A4F; padding: 20px 0; color: #fff;">
+      <div class="container">
+        <div style="display: flex; justify-content: center; align-items: center; gap: var(--sp-4); font-size: 0.95rem; flex-wrap: wrap;">
+          <span style="font-family: var(--font-body); font-weight: 400;">Est. 2001 · 20+ Years</span>
+          <span style="color: #52B788;">|</span>
+          <span style="font-family: var(--font-body); font-weight: 400;">OSHA &amp; ADA Certified</span>
+          <span style="color: #52B788;">|</span>
+          <span style="font-family: var(--font-body); font-weight: 400;">Patients from 20+ Cities</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INFO CARDS
+    ========================================================= -->
+    <section class="info-cards section--sm">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card card--border-left reveal reveal--delay-1">
+            <div class="icon--circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg" style="color: #2D6A4F;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/></svg>
+            </div>
+            <h3 class="card__title">Our Profile</h3>
+            <p class="card__body">
+              Established in 2001, ADC has enjoyed the reputation of providing one of the highest quality dental care services in Islamabad. All activities are conducted according to OSHA and American Dental Association standards.
+            </p>
+          </article>
+
+          <article class="card card--border-left reveal reveal--delay-2">
+            <div class="icon--circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg" style="color: #2D6A4F;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/></svg>
+            </div>
+            <h3 class="card__title">Care Advice</h3>
+            <p class="card__body">
+              Braces straighten teeth, giving you an appealing smile. They greatly contribute to the health of your jaw, teeth, and sometimes your overall health. Braces can move teeth at any age to achieve a beautiful, youthful result.
+            </p>
+          </article>
+
+          <article class="card card--border-left reveal reveal--delay-3">
+            <div class="icon--circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg" style="color: #2D6A4F;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="card__title">Office Hours</h3>
+            <p class="card__body">
+              <strong>Morning:</strong> 11:00am – 02:00pm<br />
+              <strong>Evening:</strong> 04:00pm – 09:00pm<br />
+              <strong>Sunday:</strong> By Special Appointment
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WELCOME
+    ========================================================= -->
+    <section class="welcome section">
+      <div class="container">
+        <div class="welcome__grid">
+          <!-- Left: intro -->
+          <div class="reveal">
+            <span class="section__label">Welcome</span>
+            <h2>Welcome to<br />American Dental Clinic</h2>
+            <div class="welcome__body">
+              <p>
+                American Dental Clinic (ADC) is an exceptional entity in the field of dental care, providing state-of-the-art facility for dental examination, diagnosis, and treatment. Established in 2001, ADC has enjoyed the reputation of providing one of the highest quality dental care services in Islamabad, Pakistan.
+              </p>
+              <p>
+                Patients are treated using <strong>disposable instruments</strong> by highly specialized and experienced Dental Surgeons. American Dental Clinic is conveniently located in the heart of Islamabad, F-10/3 — a purpose-built clinic accessible to all.
+              </p>
+              <p>
+                Patients will experience personalized care and comfort provided by the clinic atmosphere and its staff. From digital radiography to advanced procedures, the clinic utilizes an effective combination of cutting-edge technology and time-proven methods.
+              </p>
+              <a href="about.html" class="btn btn--outline" style="align-self: flex-start;">Learn More About Us</a>
+            </div>
+          </div>
+
+          <!-- Right: testimonial highlights -->
+          <div class="welcome__testimonials reveal reveal--delay-2">
+            <p class="welcome__testimonials-label">What Patients Say</p>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__quote">"</div>
+              <p class="testimonial-card__text">I've been a faithful customer of ADC for over 15 years and have nothing but high praise and sincere appreciation for the doctors and staff. My oral health has always been excellent and with their guidance, will continue to stay healthy.</p>
+              <p class="testimonial-card__name">Aliza Kamal</p>
+              <p class="testimonial-card__location">Muzaffarabad, Pakistan</p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__quote">"</div>
+              <p class="testimonial-card__text">Thank you for giving me fantastic straight teeth. I cannot tell you how much my confidence has grown. I wish you all the best success.</p>
+              <p class="testimonial-card__name">Wali Ullah</p>
+              <p class="testimonial-card__location">Islamabad, Pakistan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SERVICES TEASER
+    ========================================================= -->
+    <section class="services-teaser section">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">What We Offer</span>
+          <h2>Our Services</h2>
+          <p>A full range of dental treatments delivered with the latest technology and compassionate care for patients of all ages.</p>
+        </div>
+
+        <div class="grid-3" style="gap: var(--sp-3);">
+          <article class="service-card reveal reveal--delay-1">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="service-card__name">Cosmetic Dentistry</h3>
+            <p class="service-card__desc">Tooth whitening, dental implants, veneers, and other cosmetic procedures to give you the bright, beautiful smile you deserve.</p>
+            <a href="services.html" class="service-card__link">Learn More →</a>
+          </article>
+
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path d="M6 9l6-6 6 6M5 8h14v10c0 1.1-.9 2-2 2H7c-1.1 0-2-.9-2-2V8z"/></svg>
+            </div>
+            <h3 class="service-card__name">Crowns &amp; Bridges</h3>
+            <p class="service-card__desc">Traditional and modern methods to replace missing teeth, fabricating precision bridges and crowns cemented for lasting results.</p>
+            <a href="services.html" class="service-card__link">Learn More →</a>
+          </article>
+
+          <article class="service-card reveal reveal--delay-3">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg>
+            </div>
+            <h3 class="service-card__name">Dental Implants</h3>
+            <p class="service-card__desc">Considered the ultimate dental care solution for tooth replacement — highly trained staff has made many patients' lives more comfortable.</p>
+            <a href="services.html" class="service-card__link">Learn More →</a>
+          </article>
+
+          <article class="service-card reveal reveal--delay-1">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path d="M9 5h6m-6 0L7 9m6 0l2-4m-2 0h6v10H7V9"/></svg>
+            </div>
+            <h3 class="service-card__name">Orthodontics (Braces)</h3>
+            <p class="service-card__desc">Fixed and removable appliances, retainers, and orthodontic ligatures. Different payment plans offered with follow-up care guaranteed.</p>
+            <a href="services.html" class="service-card__link">Learn More →</a>
+          </article>
+
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/><path d="M12 5a7 7 0 0 0 0 14 7 7 0 0 0 0-14z"/></svg>
+            </div>
+            <h3 class="service-card__name">Pediatric Dentistry</h3>
+            <p class="service-card__desc">Specialized care for children through painless dentistry — from replanting and filling to crowning, with special care for children with disabilities.</p>
+            <a href="services.html" class="service-card__link">Learn More →</a>
+          </article>
+
+          <article class="service-card reveal reveal--delay-3">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="5"/><path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m2.12 2.12l4.24 4.24M1 12h6m6 0h6"/></svg>
+            </div>
+            <h3 class="service-card__name">Tooth Whitening</h3>
+            <p class="service-card__desc">New gels, laser technology, and light-accelerated systems — whiten your teeth fast at ADC for a smile that radiates confidence.</p>
+            <a href="services.html" class="service-card__link">Learn More →</a>
+          </article>
+        </div>
+
+        <div class="services-teaser__cta reveal">
+          <a href="services.html" class="btn btn--primary">View All Services →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TESTIMONIALS STRIP
+    ========================================================= -->
+    <section class="testimonials-strip section">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Patient Stories</span>
+          <h2>What Our Patients Say</h2>
+        </div>
+
+        <div class="testimonials-scroll reveal">
+          <div class="testimonial-card">
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">Just a note of thanks for the wonderful job on my new crown! I really appreciate it and will continue to refer you to anyone who asks for a good dentist!</p>
+            <p class="testimonial-card__name">Sana Gauhar</p>
+            <p class="testimonial-card__location">Birmingham, United Kingdom</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">Had a lot of work done including root canal which I was dreading. Dr. Khurrum and his dental nurse have been amazing. I am now totally relaxed about coming to the dentist.</p>
+            <p class="testimonial-card__name">Ali Khalid</p>
+            <p class="testimonial-card__location">Faisalabad, Pakistan</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">Thank you very much for looking after my teeth so well. The bridge is perfect and the colour of the tooth looks very good.</p>
+            <p class="testimonial-card__name">Mian Sami</p>
+            <p class="testimonial-card__location">Islamabad, Pakistan</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__quote">"</div>
+            <p class="testimonial-card__text">Ever since I was a child I get nervous when I go to the dentist. Since I started going to your dental clinic, I feel very comfortable, relaxed, and secure.</p>
+            <p class="testimonial-card__name">Ayesha Khan</p>
+            <p class="testimonial-card__location">Karachi, Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- About -->
+        <div>
+          <p class="footer__brand">American Dental Clinic</p>
+          <p class="footer__desc">
+            State-of-the-art dental care in the heart of Islamabad, Pakistan. Providing proper treatment for each individual since 2001.
+          </p>
+          <p style="font-size: 0.8rem; color: rgba(255,255,255,0.35);">OSHA Standards · ADA Certified · Est. 2001</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer__col-title">Quick Links</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="index.html"    class="footer__link">Home</a></li>
+            <li><a href="about.html"    class="footer__link">About Us</a></li>
+            <li><a href="services.html" class="footer__link">Services</a></li>
+            <li><a href="gallery.html"  class="footer__link">Gallery</a></li>
+            <li><a href="packages.html" class="footer__link">Packages</a></li>
+            <li><a href="contact.html"  class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="footer__col-title">Contact Us</h3>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📍</span>
+            <span>House # 227-B, Sector F-10/3,<br />North Service Road, Islamabad, Pakistan</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <span>Tel: +92 (51) 2102575, 2294490<br />Cell: +92 300-5119776</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">✉️</span>
+            <a href="mailto:drkhurrum@hotmail.com" style="color: var(--color-accent);">drkhurrum@hotmail.com</a>
+          </div>
+          <div class="footer__contact-item" style="margin-top: var(--sp-1);">
+            <span class="footer__contact-icon">🕐</span>
+            <span>Morning: 11am–2pm &nbsp;|&nbsp; Evening: 4pm–9pm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>Copyright &copy; AmericanDentalClinic.com.pk. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
